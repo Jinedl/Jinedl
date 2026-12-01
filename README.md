@@ -1,16 +1,40 @@
-## Hi there 👋
+# Денис Осипов / Denis Osipov
 
-<!--
-**Jinedl/Jinedl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Прикладная математика · Data Science · Product & Project Management · автоматизация бизнес-процессов**
 
-Here are some ideas to get you started:
+Занимаюсь задачами на стыке математических методов, разработки и создания продуктов: от анализа данных и формализации требований до прототипирования и подготовки внедрения. Магистерское исследование посвящено математической статистике и теории игр.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Актуальные проекты
+
+| Проект | Что решает | Стадия |
+|---|---|---|
+| [ГС ввод](https://github.com/Jinedl/gs-vvod-public) | Голосовой ввод производственных данных, сокращение ручных операций при контроле и замерах | Рабочий прототип, подготовка пилотов |
+| [Научное исследование](https://github.com/Jinedl/research-public) | Идентификация предпочтений и поведения агента по наблюдаемым решениям при изменении стимулов | Магистерское исследование |
+| [Новый год — новые истории](https://github.com/Jinedl/new-year-party-public) | Организация коммерческого мероприятия и цифровой гостевой путь: Telegram-бот, Mini App, регистрация | Подготовка мероприятия и интеграция |
+| [SiteLimit](https://github.com/Jinedl/SiteLimit-public) | Android-приложение для контроля времени на отдельных сайтах | Публичное описание продукта |
+
+## Техническое портфолио
+
+| Репозиторий | Что демонстрирует |
+|---|---|
+| [DataScience](https://github.com/Jinedl/DataScience) | Python, R, статистика, машинное обучение и прикладная аналитика: исследования рынка, обработка таблиц, визуализация торговли и наград |
+| [C / C++](https://github.com/Jinedl/C_Cpp_tasks) | Алгоритмы, структуры данных, работа с памятью и базовое системное программирование |
+| Автоматизация медиа МГУ-футбола | Генерация расписаний и обложек на Python по структурированным данным; пример автоматизации повторяющейся работы |
+| [Uka](https://github.com/Jinedl/Uka) | VK-бот для частной практики: сценарий взаимодействия и записи на консультацию (исторический проект) |
+
+Ранние учебные и прикладные работы представляют самостоятельный опыт программирования без генеративных ИИ-ассистентов. Исходная история публикаций сохранена; архивные проекты не выдаются за актуальные коммерческие внедрения.
+
+## Чем могу быть полезен
+
+- Работодателям: математическое моделирование, аналитика данных, Python/R/C/C++, прототипирование, продуктовые требования и управление IT-проектами.
+- Заказчикам и партнёрам: анализ бизнес-процессов, оценка возможностей автоматизации, разработка и проверка прототипов, структурирование требований к решениям.
+
+Обсудить сотрудничество можно через Issues соответствующей публичной страницы проекта.
+
+---
+
+## English
+
+I work at the intersection of applied mathematics, data science, software development and product management. My current projects cover industrial voice data entry, mathematical research on agent behavior, digital event management and Android productivity tools.
+
+The links above provide project context, current status and technical evidence. Earlier programming and analytics work was written independently, without generative AI coding assistants.
