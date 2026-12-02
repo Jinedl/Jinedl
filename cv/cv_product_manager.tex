@@ -13,11 +13,13 @@
 \usepackage{enumitem}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{fancyhdr}
+\usepackage{graphicx}
 
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{5pt}
 \addtolength{\oddsidemargin}{-0.375in}
 \addtolength{\evensidemargin}{-0.375in}
 \addtolength{\textwidth}{1in}
@@ -28,7 +30,8 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 \setlength{\parindent}{0pt}
-\titleformat{\section}{\vspace{-4pt}\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+\titleformat{\section}{\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-3pt}]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
 
 \newcommand{\resumeItem}[2]{\item\small{\textbf{#1} #2}}
 \newcommand{\resumeSubheadingI}[2]{\item\textbf{#1}\hfill\textit{#2}\par\vspace{-2pt}}
@@ -42,32 +45,38 @@
 \begin{document}
 
 %----------HEADING-----------------
-\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+\noindent\begin{minipage}[c]{3cm}
+  \includegraphics[width=\linewidth]{Den2.png}
+\end{minipage}%
+\hspace{0.5cm}%
+\begin{minipage}[c]{\dimexpr\linewidth-3.5cm\relax}
+\begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
   \textbf{{\Large Осипов Денис}} & Telegram: \href{https://t.me/Jinedl}{@Jinedl}\\
   \textit{Product Manager} & GitHub: \href{https://github.com/Jinedl}{Jinedl}\\
   \IfFileExists{contacts.tex}{\input{contacts.tex}}{}
 \end{tabular*}
-\vspace{-4pt}
+\end{minipage}
+\vspace{-3pt}
 
 %-----------EXPERIENCE-----------------
 \section{Опыт работы}
 \resumeSubHeadingListStart
+  \resumeSubheadingI{Куратор проектов, модератор и преподаватель в ВШБ МГУ}{09.2025 -- наст. вр.}
+  \resumeItemListStart
+    \resumeSubItem{Проектная работа:}{Сопровождаю проектные группы, модерирую занятия, проектирую образовательные и игротехнические решения.}
+  \resumeItemListEnd
   \resumeSubheadingI{Стажёр-аналитик в Т-Банке}{10.2025 -- 01.2026}
   \resumeItemListStart
     \resumeSubItem{Продуктовая аналитика:}{Внедрил новую методологию исследования продуктов команды геймификации, увеличив число релевантных метрик на \textbf{171\%}. Участвовал в полном цикле A/B-тестов.}
     \resumeSubItem{Предпроектное исследование:}{Сформировал one-pager цифрового продукта: анализ рынка, приоритизация механик, unit-экономика, пользовательские сценарии и бизнес-требования.}
     \resumeSubItem{Метрики и дашборды:}{Создал дашборд алертов и доработал бота оповещений, сократив время реакции на инциденты на \textbf{57\%}.}
   \resumeItemListEnd
-  \resumeSubheadingI{Куратор проектов, модератор и преподаватель в ВШБ МГУ}{2025 -- наст. вр.}
-  \resumeItemListStart
-    \resumeSubItem{Проектная работа:}{Сопровождаю проектные группы, модерирую занятия, проектирую образовательные и игротехнические решения.}
-  \resumeItemListEnd
-  \resumeSubheadingI{Руководитель проектов в Streetbasket (ивент-агентство)}{2024 -- 2025}
+  \resumeSubheadingI{Руководитель проектов в Streetbasket (ивент-агентство)}{01.2024 -- 09.2025}
   \resumeItemListStart
     \resumeSubItem{Управление проектами:}{Реализовывал проекты под ключ с аудиторией \textbf{3 000+ человек}, координировал команды до \textbf{150 человек}, управлял бюджетами, сроками и подрядчиками.}
     \resumeSubItem{Экономика:}{Снизил расходы Moscow Open 2024 на \textbf{8\%} без потери качества; взаимодействовал с заказчиками, в том числе госструктурами.}
   \resumeItemListEnd
-  \resumeSubheadingI{Аналитик данных в Airate (рекомендательный сервис)}{2022 -- 2023}
+  \resumeSubheadingI{Аналитик данных в Airate (рекомендательный сервис)}{09.2022 -- 05.2023}
   \resumeItemListStart
     \resumeSubItem{Анализ и визуализация данных:}{Разработал два приложения для визуализации торговых потоков и пересечений множеств.}
   \resumeItemListEnd
